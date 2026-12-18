@@ -1,0 +1,13 @@
+# Build
+target/
+build/
+!**/.mvn/wrapper/maven-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
